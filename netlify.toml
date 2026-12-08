@@ -1,0 +1,6 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# /api/wrap is routed by `export const config = { path: "/api/wrap" }`
+# in netlify/functions/wrap.mjs, so no redirect rule is needed.

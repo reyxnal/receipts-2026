@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receipts of 2026 — your year, itemized</title>
+<meta name="description" content="Paste your messy year. Get an itemized receipt of everything you shipped, learned, and survived in 2026.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="kicker">NETLIFY UNWRAPPED · YEAR IN REVIEW</p>
+    <h1>Receipts of 2026</h1>
+    <p class="sub">Your year was not a highlight reel. It was a long receipt.<br>Paste the mess — notes, commits, journal scraps — and we itemize it.</p>
+  </header>
+
+  <section class="card input-card">
+    <label for="log">Your 2026, unfiltered</label>
+    <textarea id="log" rows="9" placeholder="Jan — shipped the thing nobody asked for&#10;Mar — learned Postgres the hard way&#10;Jun — 47 deploys, 1 rollback, 0 regrets…"></textarea>
+    <div class="row">
+      <button id="sample" class="ghost" type="button">Use sample year</button>
+      <button id="go" class="primary" type="button">Print my receipt →</button>
+    </div>
+    <p class="hint" id="status">No login. Nothing is stored. The AI narrative runs through Netlify AI Gateway.</p>
+  </section>
+
+  <section id="receipt" class="receipt hidden" aria-live="polite">
+    <div class="r-head">
+      <p>*** RECEIPTS OF 2026 ***</p>
+      <p id="r-date"></p>
+      <p>--------------------------------</p>
+    </div>
+    <div id="r-items"></div>
+    <p class="r-line">--------------------------------</p>
+    <div id="r-totals"></div>
+    <p class="r-line">--------------------------------</p>
+    <p class="r-verdict" id="r-verdict"></p>
+    <p class="r-thanks">THANK YOU FOR SHIPPING IN 2026<br>NO REFUNDS. ONLY RECEIPTS.</p>
+    <div class="row center">
+      <button id="copy" class="ghost" type="button">Copy receipt</button>
+      <button id="again" class="ghost" type="button">Another year</button>
+    </div>
+  </section>
+
+  <footer><p>Built for Netlify Unwrapped · AI narrative via Netlify AI Gateway · Works offline with a local fallback</p></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
